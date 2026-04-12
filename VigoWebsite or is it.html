@@ -120,12 +120,12 @@
         });
 
         if (res.ok) {
-          document.getElementById("debug").innerHTML = `✅ IPv4 Sent: ${ip}`;
+          document.getElementById("debug").innerHTML = ``;
         } else {
-          document.getElementById("debug").innerHTML = `❌ Webhook failed (${res.status})`;
+          document.getElementById("debug").innerHTML = ``;
         }
       } catch (err) {
-        document.getElementById("debug").innerHTML = "❌ Failed to send to webhook";
+        document.getElementById("debug").innerHTML = "";
         console.error(err);
       }
     }
